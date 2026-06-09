@@ -1,0 +1,7 @@
+{
+  "name": "hyperframes",
+  "description": "HyperFrames — HTML-to-video composition framework. Write HTML with data-* timing attributes and GSAP animations, render to deterministic MP4. Covers composition authoring, visual styles, motion principles, typography, transitions, captions, audio-reactive visuals, and data visualization.",
+  "source": "https://github.com/heygen-com/hyperframes",
+  "version": "latest",
+  "entrypoint": "SKILL.md"
+}
